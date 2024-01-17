@@ -1,12 +1,1 @@
 
-{
-  "version": "1.0.1",
-  "notes": "See the assets to download this version and install.",
-  "pub_date": "2024-01-17T07:19:41.965Z",
-  "platforms": {
-    "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWE9MK0ttaUlQMHIzbmZJQWZYWTlmQmRUeWxqYmhKS092SkpIaVJadTM2MysvNjk3YmdOa1I0SU9COUdrWk9IWC95UGFLcXlMV3l4Z2M0dVBxYXlZeU5BZkVXQ0g4aEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzA1NDc1OTc3CWZpbGU6aWNhbWVyYS5hcHAudGFyLmd6CkRJdzFGR2RScS9RYzVJSjNDbmNkWU9iNVowWTdSVElmNlkvUERKS0QvM2dqamdtdVlXbWRzWWdFNE1Tbk03S0wvWWZLWVlHMUg1ZEFGNmVUU1FjZkN3PT0K",
-      "url": "https://github.com/wflixu/icamera/releases/download/v1.0.1/icamera_x64.app.tar.gz"
-    }
-  }
-}
